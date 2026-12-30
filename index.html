@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Undertow: check a message before you pay</title>
+<meta name="description" content="Paste a message about money. Undertow shows the warning signs, what usually comes next, whether the numbers add up, and what to say. If you already paid, it builds your recovery plan.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="theme-color" content="#0a1020"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="bay" aria-hidden="true"><picture><source media="(max-width: 899px), (max-aspect-ratio: 1/1)" srcset="assets/tall.webp"><img id="still" src="assets/wide.webp" alt=""></picture><canvas id="c"></canvas></div>
+<div id="marks"></div>
+<main id="tool">
+  <header><a id="home" href="#">Undertow</a><a id="how" href="#about">How it works</a></header>
+  <section id="start">
+    <h1>Got a message about money?</h1>
+    <p class="lead">Paste it here before you reply. You’ll see what to watch for, what usually comes next, and what to say.</p>
+    <label for="chat">The messages you got</label>
+    <textarea id="chat" spellcheck="false" autocomplete="off" placeholder="Paste a text, an email or a whole chat"></textarea>
+    <p class="note" id="empty" role="alert" hidden>Paste a message first, or try an example.</p>
+    <div class="row"><button class="main" id="go">Check it</button><a class="alt" href="#paid">I already sent something</a></div>
+    <p class="try">Try an example: <button data-ex="job">a job offer</button> <button data-ex="invest">an investment</button> <button data-ex="charge">a surprise charge</button> <button data-ex="fine">a normal text</button></p>
+    <p class="note">Your messages stay on this device. Nothing is sent or saved.</p>
+  </section>
+  <section id="result" hidden>
+    <div id="verdict"><h1 id="head" tabindex="-1"></h1><p id="line" class="lead"></p></div>
+    <nav id="tabs" aria-label="Results"><a href="#why">Why</a><a href="#next">What’s next</a><a href="#sums">The numbers</a><a href="#reply">Reply</a><a href="#paid">I paid</a></nav>
+    <div id="panel"></div>
+  </section>
+  <section id="about" hidden></section>
+</main>
+<div id="said" role="status" aria-live="polite"></div>
+<noscript><p>Undertow needs JavaScript to check a message. It runs on your device and sends nothing.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body></html>

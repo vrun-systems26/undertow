@@ -1,0 +1,5 @@
+node_modules/
+__pycache__/
+*.pyc
+prescam_full.json
+toolset.json

@@ -1,0 +1,4 @@
+// A small local server: node serve.mjs [port]
+import http from 'http'; import { readFile } from 'fs/promises'; import { extname, join, normalize } from 'path'; import { fileURLToPath } from 'url';
+const ROOT = fileURLToPath(new URL('.', import.meta.url)), PORT = +process.argv[2] || 8080, T = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+http.createServer(async (q, r) => { try { let p = normalize(decodeURIComponent(q.url.split('?')[0])); if (/[\\/]$/.test(p)) p += 'index.html'; if (p.includes('..')) throw 0; const b = await readFile(join(ROOT, p)); r.writeHead(200, { 'content-type': T[extname(p)] || 'application/octet-stream' }).end(b); } catch { r.writeHead(404).end('Not found'); } }).listen(PORT, '127.0.0.1', () => console.log('http://127.0.0.1:' + PORT));

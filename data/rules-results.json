@@ -1,0 +1,26 @@
+{
+ "quoted": {
+  "chats": 206,
+  "stop": 0.1408,
+  "slow": 0.2087,
+  "none": 0.6505
+ },
+ "scams": {
+  "chats": 2315,
+  "stop": 0.1961,
+  "slow": 0.3028,
+  "none": 0.5011
+ },
+ "service": {
+  "chats": 5021,
+  "stop": 0.0014,
+  "slow": 0.1024,
+  "none": 0.8962
+ },
+ "booking": {
+  "chats": 2753,
+  "stop": 0,
+  "slow": 0.1482,
+  "none": 0.8518
+ }
+}

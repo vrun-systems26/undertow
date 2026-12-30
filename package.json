@@ -1,0 +1,1 @@
+{"type":"module","name":"undertow","private":true,"license":"MIT","scripts":{"test":"node --test","evaluate":"node test/evaluate.mjs","start":"node serve.mjs"}}

@@ -1,0 +1,119 @@
+{
+ "slice": "newest 20%",
+ "learned_from": 9258,
+ "tested_on_reports": 2315,
+ "forecasts": 6576,
+ "how_they_ask": {
+  "forecasts": 1069,
+  "undertow": [
+   0.429,
+   0.707,
+   0.83
+  ],
+  "last_message_only": [
+   0.429,
+   0.698,
+   0.826
+  ],
+  "always_commonest": [
+   0.341,
+   0.522,
+   0.653
+  ],
+  "gain_over_commonest": [
+   0.088,
+   0.043,
+   0.13
+  ],
+  "gain_over_last_message": [
+   0,
+   -0.024,
+   0.023
+  ]
+ },
+ "forecast_error": {
+  "undertow": 0.6294,
+  "last_message_only": 0.6333,
+  "average_rates": 0.683
+ },
+ "any_first_guess": {
+  "undertow": 0.492,
+  "average_rates": 0.46
+ },
+ "calibration": [
+  {
+   "said": 0.014,
+   "happened": 0.012,
+   "n": 56896
+  },
+  {
+   "said": 0.072,
+   "happened": 0.059,
+   "n": 5970
+  },
+  {
+   "said": 0.146,
+   "happened": 0.146,
+   "n": 4524
+  },
+  {
+   "said": 0.252,
+   "happened": 0.281,
+   "n": 3427
+  },
+  {
+   "said": 0.349,
+   "happened": 0.368,
+   "n": 2995
+  },
+  {
+   "said": 0.45,
+   "happened": 0.447,
+   "n": 2325
+  },
+  {
+   "said": 0.578,
+   "happened": 0.601,
+   "n": 2175
+  },
+  {
+   "said": 0.757,
+   "happened": 0.777,
+   "n": 600
+  }
+ ],
+ "by_ask": {
+  "gift": {
+   "n": 97,
+   "first_guess": 0.2
+  },
+  "crypto": {
+   "n": 158,
+   "first_guess": 0.56
+  },
+  "check": {
+   "n": 144,
+   "first_guess": 0.61
+  },
+  "identity": {
+   "n": 323,
+   "first_guess": 0.6
+  },
+  "bank": {
+   "n": 199,
+   "first_guess": 0.26
+  },
+  "code": {
+   "n": 15,
+   "first_guess": 0
+  },
+  "device": {
+   "n": 31,
+   "first_guess": 0.03
+  },
+  "move": {
+   "n": 102,
+   "first_guess": 0.16
+  }
+ }
+}
