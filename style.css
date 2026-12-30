@@ -11,6 +11,7 @@ h1 { font: 400 clamp(34px, 3.3vw, 50px)/1.06 Newsreader, Georgia, serif; letter-
 label { display: block } #start label { margin: 24px 0 8px; color: var(--soft) }
 textarea, input, select { font: inherit; color: var(--ink); background: rgba(4,8,18,.62); border: 1px solid var(--edge); border-radius: 6px; padding: 12px 14px; width: 100% } textarea { resize: none } #chat { flex: 0 1 230px; min-height: 96px } ::placeholder { color: #a79ea8; opacity: 1 } input, select { min-height: 46px; padding: 8px 12px }
 :focus-visible { outline: 2px solid var(--lamp); outline-offset: 2px }
+h1:focus-visible { outline: 0 }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; min-height: 44px } .row { display: flex; gap: 22px; align-items: center; margin: 16px 0; flex-wrap: wrap }
 .main { background: var(--lamp); color: #21140a; font-weight: 600; border-radius: 6px; padding: 0 24px; min-height: 50px; font-size: 18px } .main:hover { background: #ffd39b } .alt { min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 4px; text-decoration-color: var(--lamp) } .alt:hover { color: var(--lamp) }
 .try { color: var(--soft); margin: 2px 0 10px } .try button { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(255,194,122,.6); text-underline-offset: 4px; padding: 0 6px } .try button:hover { color: var(--lamp) }
