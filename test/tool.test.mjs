@@ -2,7 +2,7 @@ import test from 'node:test'; import assert from 'node:assert/strict'; import { 
 const ids = t => check(t).reasons.map(r => r.id), level = t => check(t).answer.level;
 test('reads chats pasted from different apps', () => {
   assert.deepEqual(parse('[12/3/26, 9:14:02 PM] Lisa: Hi there\n[12/3/26, 9:15:10 PM] Me: who is this?\n[12/3/26, 9:16:00 PM] Lisa: Your new friend\nand more').map(m => [m.who, m.text]), [['Lisa', 'Hi there'], ['Me', 'who is this?'], ['Lisa', 'Your new friend and more']]);
-  assert.deepEqual(parse('12/03/2026, 21:14 - Mark HR: Hello\n12/03/2026, 21:15 - Me: ok').map(m => m.who), ['Mark HR', 'Me']); assert.equal(parse('Hello dear\nSend $50').length, 2); assert.equal(parse('https://a.com/x\nTotal: $50')[0].who, null); assert.deepEqual(parse(''), []);
+  assert.deepEqual(parse('12/03/2026, 21:14 - Mark HR: Hello\n12/03/2026, 21:15 - Me: ok').map(m => m.who), ['Mark HR', 'Me']); assert.equal(parse('Hello dear\nSend $50').length, 2); assert.equal(parse('https://a.com/x\nTotal: $50')[0].who, null); assert.deepEqual(parse(''), []); assert.deepEqual(facts(parse('Mark (HR): Hello\nMe: hi\nMark (HR): Deposit it')).who, ['Mark (HR)']);
 });
 test('stops the things official advice says never to do', () => {
   assert.ok(ids('Please buy $200 in Apple gift cards and send me the numbers on the back').includes('gift')); assert.ok(ids('I just texted you a verification code, can you read me the code?').includes('code')); assert.ok(ids('Download AnyDesk so I can fix it').includes('device'));
